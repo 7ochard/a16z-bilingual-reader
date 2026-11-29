@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-29",
+  "article": {
+    "title": "Building networks for agents",
+    "title_zh": "构建面向智能体的交易网络",
+    "published_at": "2026-11-10",
+    "url": "https://a16zfrontier.com/posts/article/building-networks-for-agents/"
+  },
+  "words": [
+    {
+      "term": "preference",
+      "ipa": "/ˈpref.ər.əns/",
+      "meaning_zh": "买方的选择偏好"
+    },
+    {
+      "term": "supplier",
+      "ipa": "/səˈplaɪ.ɚ/",
+      "meaning_zh": "提供商品或服务的一方"
+    },
+    {
+      "term": "exchange",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "meaning_zh": "交换商品或服务的交易"
+    },
+    {
+      "term": "flexible",
+      "ipa": "/ˈflek.sə.bəl/",
+      "meaning_zh": "时间或条件可灵活调整"
+    },
+    {
+      "term": "capacity",
+      "ipa": "/kəˈpæs.ə.t̬i/",
+      "meaning_zh": "供方可用的接待能力"
+    },
+    {
+      "term": "intent",
+      "ipa": "/ɪnˈtent/",
+      "meaning_zh": "以目标和条件表达的交易意图"
+    },
+    {
+      "term": "liquidity",
+      "ipa": "/lɪˈkwɪd.ə.t̬i/",
+      "meaning_zh": "可用于成交的流动性"
+    },
+    {
+      "term": "negotiate",
+      "ipa": "/nəˈɡoʊ.ʃi.eɪt/",
+      "meaning_zh": "协商价格或履约条件"
+    },
+    {
+      "term": "delegate",
+      "ipa": "/ˈdel.ə.ɡeɪt/",
+      "meaning_zh": "把采购决定委托给代理"
+    },
+    {
+      "term": "transact",
+      "ipa": "/trænˈzækt/",
+      "meaning_zh": "在市场平台上进行交易"
+    }
+  ]
+}

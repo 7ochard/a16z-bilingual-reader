@@ -1,61 +1,61 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "article": {
-    "title": "Enterprises need more than payments to put agents to work",
-    "title_zh": "企业要让 AI 智能体真正干活，光有支付还不够",
-    "published_at": "2026-11-17",
-    "url": "https://a16zfrontier.com/posts/article/enterprises-need-more-than-payments/"
+    "title": "Building networks for agents",
+    "title_zh": "构建面向智能体的交易网络",
+    "published_at": "2026-11-10",
+    "url": "https://a16zfrontier.com/posts/article/building-networks-for-agents/"
   },
   "words": [
     {
-      "term": "infrastructure",
-      "ipa": "/ˈɪn.frəˌstrʌk.tʃɚ/",
-      "meaning_zh": "支撑智能体运行的基础设施"
+      "term": "preference",
+      "ipa": "/ˈpref.ər.əns/",
+      "meaning_zh": "买方的选择偏好"
     },
     {
-      "term": "inference",
-      "ipa": "/ˈɪn.fɚ.əns/",
-      "meaning_zh": "运行模型得出结果的推理"
+      "term": "supplier",
+      "ipa": "/səˈplaɪ.ɚ/",
+      "meaning_zh": "提供商品或服务的一方"
     },
     {
-      "term": "deployment",
-      "ipa": "/dɪˈplɔɪ.mənt/",
-      "meaning_zh": "把系统投入实际使用的部署"
+      "term": "exchange",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "meaning_zh": "交换商品或服务的交易"
     },
     {
-      "term": "reliability",
-      "ipa": "/rɪˌlaɪ.əˈbɪl.ə.t̬i/",
-      "meaning_zh": "稳定完成任务的可靠性"
+      "term": "flexible",
+      "ipa": "/ˈflek.sə.bəl/",
+      "meaning_zh": "时间或条件可灵活调整"
     },
     {
-      "term": "authorize",
-      "ipa": "/ˈɑː.θɚ.aɪz/",
-      "meaning_zh": "批准执行具体操作"
+      "term": "capacity",
+      "ipa": "/kəˈpæs.ə.t̬i/",
+      "meaning_zh": "供方可用的接待能力"
+    },
+    {
+      "term": "intent",
+      "ipa": "/ɪnˈtent/",
+      "meaning_zh": "以目标和条件表达的交易意图"
+    },
+    {
+      "term": "liquidity",
+      "ipa": "/lɪˈkwɪd.ə.t̬i/",
+      "meaning_zh": "可用于成交的流动性"
+    },
+    {
+      "term": "negotiate",
+      "ipa": "/nəˈɡoʊ.ʃi.eɪt/",
+      "meaning_zh": "协商价格或履约条件"
     },
     {
       "term": "delegate",
       "ipa": "/ˈdel.ə.ɡeɪt/",
-      "meaning_zh": "把限定任务委托给他者"
+      "meaning_zh": "把采购决定委托给代理"
     },
     {
-      "term": "revoke",
-      "ipa": "/rɪˈvoʊk/",
-      "meaning_zh": "收回先前授予的权限"
-    },
-    {
-      "term": "adoption",
-      "ipa": "/əˈdɑːp.ʃən/",
-      "meaning_zh": "组织采纳并使用一项工具"
-    },
-    {
-      "term": "leakage",
-      "ipa": "/ˈliː.kɪdʒ/",
-      "meaning_zh": "信息流向未获授权处的泄露"
-    },
-    {
-      "term": "autonomy",
-      "ipa": "/ɑːˈtɑː.nə.mi/",
-      "meaning_zh": "无需人工逐步介入的自主性"
+      "term": "transact",
+      "ipa": "/trænˈzækt/",
+      "meaning_zh": "在市场平台上进行交易"
     }
   ]
 }
