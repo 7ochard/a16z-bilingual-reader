@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-30",
+  "article": {
+    "title": "Reusable networks",
+    "title_zh": "可复用的网络",
+    "published_at": "2026-11-03",
+    "url": "https://a16zfrontier.com/posts/article/reusable-networks-as-moat/"
+  },
+  "words": [
+    {
+      "term": "assemble",
+      "ipa": "/əˈsem.bəl/",
+      "meaning_zh": "用已有模块组装应用"
+    },
+    {
+      "term": "liquidity",
+      "ipa": "/lɪˈkwɪd.ə.t̬i/",
+      "meaning_zh": "市场可用的成交能力"
+    },
+    {
+      "term": "experimentation",
+      "ipa": "/ɪkˌsper.ə.menˈteɪ.ʃən/",
+      "meaning_zh": "通过反复试验探索方案"
+    },
+    {
+      "term": "expertise",
+      "ipa": "/ˌek.spɝːˈtiːz/",
+      "meaning_zh": "交付所需的专业能力"
+    },
+    {
+      "term": "prototype",
+      "ipa": "/ˈproʊ.t̬ə.taɪp/",
+      "meaning_zh": "用于早期验证的原型"
+    },
+    {
+      "term": "governance",
+      "ipa": "/ˈɡʌv.ɚ.nəns/",
+      "meaning_zh": "网络规则的治理机制"
+    },
+    {
+      "term": "scarce",
+      "ipa": "/skers/",
+      "meaning_zh": "难以复制而稀缺的"
+    },
+    {
+      "term": "reputation",
+      "ipa": "/ˌrep.jəˈteɪ.ʃən/",
+      "meaning_zh": "履约积累的可信声誉"
+    },
+    {
+      "term": "settlement",
+      "ipa": "/ˈset̬.əl.mənt/",
+      "meaning_zh": "交易完成后的资金结算"
+    },
+    {
+      "term": "provenance",
+      "ipa": "/ˈprɑː.vən.əns/",
+      "meaning_zh": "资产的可追溯来源"
+    }
+  ]
+}

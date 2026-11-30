@@ -1,61 +1,61 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "article": {
-    "title": "Building networks for agents",
-    "title_zh": "构建面向智能体的交易网络",
-    "published_at": "2026-11-10",
-    "url": "https://a16zfrontier.com/posts/article/building-networks-for-agents/"
+    "title": "Reusable networks",
+    "title_zh": "可复用的网络",
+    "published_at": "2026-11-03",
+    "url": "https://a16zfrontier.com/posts/article/reusable-networks-as-moat/"
   },
   "words": [
     {
-      "term": "preference",
-      "ipa": "/ˈpref.ər.əns/",
-      "meaning_zh": "买方的选择偏好"
-    },
-    {
-      "term": "supplier",
-      "ipa": "/səˈplaɪ.ɚ/",
-      "meaning_zh": "提供商品或服务的一方"
-    },
-    {
-      "term": "exchange",
-      "ipa": "/ɪksˈtʃeɪndʒ/",
-      "meaning_zh": "交换商品或服务的交易"
-    },
-    {
-      "term": "flexible",
-      "ipa": "/ˈflek.sə.bəl/",
-      "meaning_zh": "时间或条件可灵活调整"
-    },
-    {
-      "term": "capacity",
-      "ipa": "/kəˈpæs.ə.t̬i/",
-      "meaning_zh": "供方可用的接待能力"
-    },
-    {
-      "term": "intent",
-      "ipa": "/ɪnˈtent/",
-      "meaning_zh": "以目标和条件表达的交易意图"
+      "term": "assemble",
+      "ipa": "/əˈsem.bəl/",
+      "meaning_zh": "用已有模块组装应用"
     },
     {
       "term": "liquidity",
       "ipa": "/lɪˈkwɪd.ə.t̬i/",
-      "meaning_zh": "可用于成交的流动性"
+      "meaning_zh": "市场可用的成交能力"
     },
     {
-      "term": "negotiate",
-      "ipa": "/nəˈɡoʊ.ʃi.eɪt/",
-      "meaning_zh": "协商价格或履约条件"
+      "term": "experimentation",
+      "ipa": "/ɪkˌsper.ə.menˈteɪ.ʃən/",
+      "meaning_zh": "通过反复试验探索方案"
     },
     {
-      "term": "delegate",
-      "ipa": "/ˈdel.ə.ɡeɪt/",
-      "meaning_zh": "把采购决定委托给代理"
+      "term": "expertise",
+      "ipa": "/ˌek.spɝːˈtiːz/",
+      "meaning_zh": "交付所需的专业能力"
     },
     {
-      "term": "transact",
-      "ipa": "/trænˈzækt/",
-      "meaning_zh": "在市场平台上进行交易"
+      "term": "prototype",
+      "ipa": "/ˈproʊ.t̬ə.taɪp/",
+      "meaning_zh": "用于早期验证的原型"
+    },
+    {
+      "term": "governance",
+      "ipa": "/ˈɡʌv.ɚ.nəns/",
+      "meaning_zh": "网络规则的治理机制"
+    },
+    {
+      "term": "scarce",
+      "ipa": "/skers/",
+      "meaning_zh": "难以复制而稀缺的"
+    },
+    {
+      "term": "reputation",
+      "ipa": "/ˌrep.jəˈteɪ.ʃən/",
+      "meaning_zh": "履约积累的可信声誉"
+    },
+    {
+      "term": "settlement",
+      "ipa": "/ˈset̬.əl.mənt/",
+      "meaning_zh": "交易完成后的资金结算"
+    },
+    {
+      "term": "provenance",
+      "ipa": "/ˈprɑː.vən.əns/",
+      "meaning_zh": "资产的可追溯来源"
     }
   ]
 }
