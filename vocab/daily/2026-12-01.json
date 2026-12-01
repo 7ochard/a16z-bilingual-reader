@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-01",
+  "article": {
+    "title": "The rise of generative networks",
+    "title_zh": "生成式网络的兴起",
+    "published_at": "2026-10-28",
+    "url": "https://a16zfrontier.com/posts/article/rise-generative-networks/"
+  },
+  "words": [
+    {
+      "term": "distribution",
+      "ipa": "/ˌdɪs.trɪˈbjuː.ʃən/",
+      "meaning_zh": "让内容触达受众的分发"
+    },
+    {
+      "term": "constrain",
+      "ipa": "/kənˈstreɪn/",
+      "meaning_zh": "限制内容产出的规模"
+    },
+    {
+      "term": "latent",
+      "ipa": "/ˈleɪ.tənt/",
+      "meaning_zh": "尚未释放的潜在供给"
+    },
+    {
+      "term": "erode",
+      "ipa": "/ɪˈroʊd/",
+      "meaning_zh": "逐步缩小创作能力差距"
+    },
+    {
+      "term": "remix",
+      "ipa": "/ˌriːˈmɪks/",
+      "meaning_zh": "重组既有素材再创作"
+    },
+    {
+      "term": "demand",
+      "ipa": "/dɪˈmænd/",
+      "meaning_zh": "受众对内容的需求"
+    },
+    {
+      "term": "emerge",
+      "ipa": "/ɪˈmɝːdʒ/",
+      "meaning_zh": "新形式逐步出现"
+    },
+    {
+      "term": "multiplayer",
+      "ipa": "/ˈmʌl.ti.pleɪ.ɚ/",
+      "meaning_zh": "支持多人共同参与的"
+    },
+    {
+      "term": "structural",
+      "ipa": "/ˈstrʌk.tʃɚ.əl/",
+      "meaning_zh": "源于产品结构的"
+    },
+    {
+      "term": "incumbent",
+      "ipa": "/ɪnˈkʌm.bənt/",
+      "meaning_zh": "市场中已占位的平台"
+    }
+  ]
+}
