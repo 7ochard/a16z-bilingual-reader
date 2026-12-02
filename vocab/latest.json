@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "article": {
-    "title": "The rise of generative networks",
-    "title_zh": "生成式网络的兴起",
-    "published_at": "2026-10-28",
-    "url": "https://a16zfrontier.com/posts/article/rise-generative-networks/"
+    "title": "Investing in Pure",
+    "title_zh": "投资 Pure：用公开订单簿交易实物贵金属",
+    "published_at": "2026-12-01",
+    "url": "https://a16z.com/announcement/investing-in-pure/"
   },
   "words": [
     {
-      "term": "distribution",
-      "ipa": "/ˌdɪs.trɪˈbjuː.ʃən/",
-      "meaning_zh": "让内容触达受众的分发"
+      "term": "dealer",
+      "ipa": "/ˈdiː.lɚ/",
+      "meaning_zh": "实物贵金属经销商"
     },
     {
-      "term": "constrain",
-      "ipa": "/kənˈstreɪn/",
-      "meaning_zh": "限制内容产出的规模"
+      "term": "marketplace",
+      "ipa": "/ˈmɑːr.kɪt.pleɪs/",
+      "meaning_zh": "撮合买卖的交易平台"
     },
     {
-      "term": "latent",
-      "ipa": "/ˈleɪ.tənt/",
-      "meaning_zh": "尚未释放的潜在供给"
+      "term": "authentication",
+      "ipa": "/ɑːˌθen.t̬əˈkeɪ.ʃən/",
+      "meaning_zh": "确认实物真伪的鉴定"
     },
     {
-      "term": "erode",
-      "ipa": "/ɪˈroʊd/",
-      "meaning_zh": "逐步缩小创作能力差距"
+      "term": "bullion",
+      "ipa": "/ˈbʊl.i.ən/",
+      "meaning_zh": "按金属含量计价的金银"
     },
     {
-      "term": "remix",
-      "ipa": "/ˌriːˈmɪks/",
-      "meaning_zh": "重组既有素材再创作"
+      "term": "spread",
+      "ipa": "/spred/",
+      "meaning_zh": "买入价与卖出价的差额"
     },
     {
-      "term": "demand",
-      "ipa": "/dɪˈmænd/",
-      "meaning_zh": "受众对内容的需求"
+      "term": "premium",
+      "ipa": "/ˈpriː.mi.əm/",
+      "meaning_zh": "高于现货基准价的溢价"
     },
     {
-      "term": "emerge",
-      "ipa": "/ɪˈmɝːdʒ/",
-      "meaning_zh": "新形式逐步出现"
+      "term": "bid",
+      "ipa": "/bɪd/",
+      "meaning_zh": "买方愿意支付的报价"
     },
     {
-      "term": "multiplayer",
-      "ipa": "/ˈmʌl.ti.pleɪ.ɚ/",
-      "meaning_zh": "支持多人共同参与的"
+      "term": "liquidity",
+      "ipa": "/lɪˈkwɪd.ə.t̬i/",
+      "meaning_zh": "以合理价格快速成交的能力"
     },
     {
-      "term": "structural",
-      "ipa": "/ˈstrʌk.tʃɚ.əl/",
-      "meaning_zh": "源于产品结构的"
+      "term": "vault",
+      "ipa": "/vɑːlt/",
+      "meaning_zh": "保管贵金属的金库"
     },
     {
-      "term": "incumbent",
-      "ipa": "/ɪnˈkʌm.bənt/",
-      "meaning_zh": "市场中已占位的平台"
+      "term": "settlement",
+      "ipa": "/ˈset̬.əl.mənt/",
+      "meaning_zh": "完成款项和货品交割"
     }
   ]
 }

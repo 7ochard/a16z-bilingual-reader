@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "article": {
+    "title": "Investing in Pure",
+    "title_zh": "投资 Pure：用公开订单簿交易实物贵金属",
+    "published_at": "2026-12-01",
+    "url": "https://a16z.com/announcement/investing-in-pure/"
+  },
+  "words": [
+    {
+      "term": "dealer",
+      "ipa": "/ˈdiː.lɚ/",
+      "meaning_zh": "实物贵金属经销商"
+    },
+    {
+      "term": "marketplace",
+      "ipa": "/ˈmɑːr.kɪt.pleɪs/",
+      "meaning_zh": "撮合买卖的交易平台"
+    },
+    {
+      "term": "authentication",
+      "ipa": "/ɑːˌθen.t̬əˈkeɪ.ʃən/",
+      "meaning_zh": "确认实物真伪的鉴定"
+    },
+    {
+      "term": "bullion",
+      "ipa": "/ˈbʊl.i.ən/",
+      "meaning_zh": "按金属含量计价的金银"
+    },
+    {
+      "term": "spread",
+      "ipa": "/spred/",
+      "meaning_zh": "买入价与卖出价的差额"
+    },
+    {
+      "term": "premium",
+      "ipa": "/ˈpriː.mi.əm/",
+      "meaning_zh": "高于现货基准价的溢价"
+    },
+    {
+      "term": "bid",
+      "ipa": "/bɪd/",
+      "meaning_zh": "买方愿意支付的报价"
+    },
+    {
+      "term": "liquidity",
+      "ipa": "/lɪˈkwɪd.ə.t̬i/",
+      "meaning_zh": "以合理价格快速成交的能力"
+    },
+    {
+      "term": "vault",
+      "ipa": "/vɑːlt/",
+      "meaning_zh": "保管贵金属的金库"
+    },
+    {
+      "term": "settlement",
+      "ipa": "/ˈset̬.əl.mənt/",
+      "meaning_zh": "完成款项和货品交割"
+    }
+  ]
+}
