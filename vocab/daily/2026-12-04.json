@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-04",
+  "article": {
+    "title": "Infinite Hands: Healthcare’s Robotics Moment",
+    "title_zh": "无限之手：医疗机器人的时机",
+    "published_at": "2026-12-03",
+    "url": "https://a16z.com/infinite-hands-healthcares-robotics-moment/"
+  },
+  "words": [
+    {
+      "term": "bottleneck",
+      "ipa": "/ˈbɑː.t̬əl.nek/",
+      "meaning_zh": "限制医疗供给的瓶颈"
+    },
+    {
+      "term": "biopsy",
+      "ipa": "/ˈbaɪ.ɑːp.si/",
+      "meaning_zh": "取组织样本检查的活检"
+    },
+    {
+      "term": "specialist",
+      "ipa": "/ˈspeʃ.əl.ɪst/",
+      "meaning_zh": "具备专科能力的医护人员"
+    },
+    {
+      "term": "procedure",
+      "ipa": "/prəˈsiː.dʒɚ/",
+      "meaning_zh": "具体的临床操作"
+    },
+    {
+      "term": "supervise",
+      "ipa": "/ˈsuː.pɚ.vaɪz/",
+      "meaning_zh": "监督设备运行并负责干预"
+    },
+    {
+      "term": "noninvasive",
+      "ipa": "/ˌnɑːn.ɪnˈveɪ.sɪv/",
+      "meaning_zh": "不侵入人体的"
+    },
+    {
+      "term": "incumbent",
+      "ipa": "/ɪnˈkʌm.bənt/",
+      "meaning_zh": "已在市场占据地位的企业"
+    },
+    {
+      "term": "regulatory",
+      "ipa": "/ˈreɡ.jə.lə.tɔːr.i/",
+      "meaning_zh": "与医疗器械监管有关的"
+    },
+    {
+      "term": "simulation",
+      "ipa": "/ˌsɪm.jəˈleɪ.ʃən/",
+      "meaning_zh": "用于训练或测试的仿真"
+    },
+    {
+      "term": "autonomy",
+      "ipa": "/ɑːˈtɑː.nə.mi/",
+      "meaning_zh": "设备在限定范围内自主操作"
+    }
+  ]
+}
