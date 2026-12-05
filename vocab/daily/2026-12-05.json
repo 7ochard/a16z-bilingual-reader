@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-05",
+  "article": {
+    "title": "Upside Down Hiring",
+    "title_zh": "倒过来招聘：先找人，再定岗",
+    "published_at": "2026-12-02",
+    "url": "https://a16z.com/upside-down-hiring/"
+  },
+  "words": [
+    {
+      "term": "playbook",
+      "ipa": "/ˈpleɪ.bʊk/",
+      "meaning_zh": "可反复执行的工作方法"
+    },
+    {
+      "term": "trajectory",
+      "ipa": "/trəˈdʒek.tɚ.i/",
+      "meaning_zh": "企业未来的发展走向"
+    },
+    {
+      "term": "replicable",
+      "ipa": "/ˈrep.lɪk.ə.bəl/",
+      "meaning_zh": "能在多次招聘中复用的"
+    },
+    {
+      "term": "defensible",
+      "ipa": "/dɪˈfen.sə.bəl/",
+      "meaning_zh": "有充分理由可说明的"
+    },
+    {
+      "term": "competency",
+      "ipa": "/ˈkɑːm.pə.t̬ən.si/",
+      "meaning_zh": "履行职责所需的能力"
+    },
+    {
+      "term": "interchangeable",
+      "ipa": "/ˌɪn.t̬ɚˈtʃeɪn.dʒə.bəl/",
+      "meaning_zh": "可以互相替代的"
+    },
+    {
+      "term": "leverage",
+      "ipa": "/ˈlev.ɚ.ɪdʒ/",
+      "meaning_zh": "放大团队产出的作用"
+    },
+    {
+      "term": "specialist",
+      "ipa": "/ˈspeʃ.əl.ɪst/",
+      "meaning_zh": "在某领域有深度的专家"
+    },
+    {
+      "term": "rubric",
+      "ipa": "/ˈruː.brɪk/",
+      "meaning_zh": "用于统一评估的评分准则"
+    },
+    {
+      "term": "generalist",
+      "ipa": "/ˈdʒen.ər.əl.ɪst/",
+      "meaning_zh": "能覆盖多类工作的通才"
+    }
+  ]
+}
