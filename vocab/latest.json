@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "article": {
-    "title": "Upside Down Hiring",
-    "title_zh": "倒过来招聘：先找人，再定岗",
-    "published_at": "2026-12-02",
-    "url": "https://a16z.com/upside-down-hiring/"
+    "title": "Charts of the Week: Situation Monitoring Is So Back",
+    "title_zh": "每周图表：实时追踪新闻又热起来了",
+    "published_at": "2026-12-04",
+    "url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring"
   },
   "words": [
     {
-      "term": "playbook",
-      "ipa": "/ˈpleɪ.bʊk/",
-      "meaning_zh": "可反复执行的工作方法"
+      "term": "acquisition",
+      "ipa": "/ˌæk.wəˈzɪʃ.ən/",
+      "meaning_zh": "对平台所有权的收购"
     },
     {
-      "term": "trajectory",
-      "ipa": "/trəˈdʒek.tɚ.i/",
-      "meaning_zh": "企业未来的发展走向"
+      "term": "surge",
+      "ipa": "/sɝːdʒ/",
+      "meaning_zh": "指标短期内快速上升"
     },
     {
-      "term": "replicable",
-      "ipa": "/ˈrep.lɪk.ə.bəl/",
-      "meaning_zh": "能在多次招聘中复用的"
+      "term": "resurgence",
+      "ipa": "/rɪˈsɝː.dʒəns/",
+      "meaning_zh": "关注度下降之后再度回升"
     },
     {
-      "term": "defensible",
-      "ipa": "/dɪˈfen.sə.bəl/",
-      "meaning_zh": "有充分理由可说明的"
+      "term": "culprit",
+      "ipa": "/ˈkʌl.prɪt/",
+      "meaning_zh": "最可能造成变化的原因"
     },
     {
-      "term": "competency",
-      "ipa": "/ˈkɑːm.pə.t̬ən.si/",
-      "meaning_zh": "履行职责所需的能力"
+      "term": "precipitate",
+      "ipa": "/prɪˈsɪp.ə.teɪt/",
+      "meaning_zh": "促使变化突然发生"
     },
     {
-      "term": "interchangeable",
-      "ipa": "/ˌɪn.t̬ɚˈtʃeɪn.dʒə.bəl/",
-      "meaning_zh": "可以互相替代的"
+      "term": "attributable",
+      "ipa": "/əˈtrɪb.jə.t̬ə.bəl/",
+      "meaning_zh": "可归因于某一因素的"
     },
     {
-      "term": "leverage",
-      "ipa": "/ˈlev.ɚ.ɪdʒ/",
-      "meaning_zh": "放大团队产出的作用"
+      "term": "installment",
+      "ipa": "/ɪnˈstɑːl.mənt/",
+      "meaning_zh": "连载通讯中的一期"
     },
     {
-      "term": "specialist",
-      "ipa": "/ˈspeʃ.əl.ɪst/",
-      "meaning_zh": "在某领域有深度的专家"
+      "term": "apprehension",
+      "ipa": "/ˌæp.rəˈhen.ʃən/",
+      "meaning_zh": "用户面对新流程的顾虑"
     },
     {
-      "term": "rubric",
-      "ipa": "/ˈruː.brɪk/",
-      "meaning_zh": "用于统一评估的评分准则"
+      "term": "unprecedented",
+      "ipa": "/ʌnˈpres.ə.den.t̬ɪd/",
+      "meaning_zh": "在可比记录中前所未见的"
     },
     {
-      "term": "generalist",
-      "ipa": "/ˈdʒen.ər.əl.ɪst/",
-      "meaning_zh": "能覆盖多类工作的通才"
+      "term": "extrapolate",
+      "ipa": "/ɪkˈstræp.ə.leɪt/",
+      "meaning_zh": "用样本外推更大的总量"
     }
   ]
 }
