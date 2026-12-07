@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "article": {
-    "title": "Charts of the Week: Situation Monitoring Is So Back",
-    "title_zh": "每周图表：实时追踪新闻又热起来了",
-    "published_at": "2026-12-04",
-    "url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring"
+    "title": "Investing In Pangram",
+    "title_zh": "投资 Pangram",
+    "published_at": "2026-03-03",
+    "url": "https://a16z.com/announcement/investing-in-pangram/"
   },
   "words": [
     {
-      "term": "acquisition",
-      "ipa": "/ˌæk.wəˈzɪʃ.ən/",
-      "meaning_zh": "对平台所有权的收购"
+      "term": "scarce",
+      "ipa": "/skers/",
+      "meaning_zh": "供应相对稀缺的"
     },
     {
-      "term": "surge",
-      "ipa": "/sɝːdʒ/",
-      "meaning_zh": "指标短期内快速上升"
+      "term": "foundational",
+      "ipa": "/faʊnˈdeɪ.ʃən.əl/",
+      "meaning_zh": "支撑后续判断的基础性"
     },
     {
-      "term": "resurgence",
-      "ipa": "/rɪˈsɝː.dʒəns/",
-      "meaning_zh": "关注度下降之后再度回升"
+      "term": "verifiable",
+      "ipa": "/ˌver.əˈfaɪ.ə.bəl/",
+      "meaning_zh": "可以用证据核验的"
     },
     {
-      "term": "culprit",
-      "ipa": "/ˈkʌl.prɪt/",
-      "meaning_zh": "最可能造成变化的原因"
+      "term": "detection",
+      "ipa": "/dɪˈtek.ʃən/",
+      "meaning_zh": "识别内容来源的检测"
     },
     {
-      "term": "precipitate",
-      "ipa": "/prɪˈsɪp.ə.teɪt/",
-      "meaning_zh": "促使变化突然发生"
+      "term": "bounty",
+      "ipa": "/ˈbaʊn.t̬i/",
+      "meaning_zh": "报告有效错误的奖励"
     },
     {
-      "term": "attributable",
-      "ipa": "/əˈtrɪb.jə.t̬ə.bəl/",
-      "meaning_zh": "可归因于某一因素的"
+      "term": "overwhelm",
+      "ipa": "/ˌoʊ.vɚˈwelm/",
+      "meaning_zh": "数量太多以致审核吃不消"
     },
     {
-      "term": "installment",
-      "ipa": "/ɪnˈstɑːl.mənt/",
-      "meaning_zh": "连载通讯中的一期"
+      "term": "submission",
+      "ipa": "/səbˈmɪʃ.ən/",
+      "meaning_zh": "交给机构审核的投稿"
     },
     {
-      "term": "apprehension",
-      "ipa": "/ˌæp.rəˈhen.ʃən/",
-      "meaning_zh": "用户面对新流程的顾虑"
+      "term": "amplify",
+      "ipa": "/ˈæm.plə.faɪ/",
+      "meaning_zh": "扩大未经证实内容的传播"
     },
     {
-      "term": "unprecedented",
-      "ipa": "/ʌnˈpres.ə.den.t̬ɪd/",
-      "meaning_zh": "在可比记录中前所未见的"
+      "term": "fabricate",
+      "ipa": "/ˈfæb.rɪ.keɪt/",
+      "meaning_zh": "捏造不真实的内容"
     },
     {
-      "term": "extrapolate",
-      "ipa": "/ɪkˈstræp.ə.leɪt/",
-      "meaning_zh": "用样本外推更大的总量"
+      "term": "provenance",
+      "ipa": "/ˈprɑː.vən.əns/",
+      "meaning_zh": "内容的来源与形成过程"
     }
   ]
 }
