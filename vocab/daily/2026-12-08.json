@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-08",
+  "article": {
+    "title": "The Innovator’s DiLLMa",
+    "title_zh": "创新者的 LLM 窘境",
+    "published_at": "2026-12-07",
+    "url": "https://www.a16z.news/p/the-innovators-dillma"
+  },
+  "words": [
+    {
+      "term": "hallmark",
+      "ipa": "/ˈhɑːl.mɑːrk/",
+      "meaning_zh": "标志性特征"
+    },
+    {
+      "term": "canonical",
+      "ipa": "/kəˈnɑː.nɪ.kəl/",
+      "meaning_zh": "被奉为经典的"
+    },
+    {
+      "term": "reconcile",
+      "ipa": "/ˈrek.ən.saɪl/",
+      "meaning_zh": "协调相互冲突的需求"
+    },
+    {
+      "term": "premise",
+      "ipa": "/ˈprem.ɪs/",
+      "meaning_zh": "论证前提"
+    },
+    {
+      "term": "incumbent",
+      "ipa": "/ɪnˈkʌm.bənt/",
+      "meaning_zh": "现有行业主导者"
+    },
+    {
+      "term": "inevitable",
+      "ipa": "/ˌɪnˈev.ə.t̬ə.bəl/",
+      "meaning_zh": "不可避免的"
+    },
+    {
+      "term": "novel",
+      "ipa": "/ˈnɑː.vəl/",
+      "meaning_zh": "新颖的"
+    },
+    {
+      "term": "segment",
+      "ipa": "/ˈseɡ.mənt/",
+      "meaning_zh": "细分市场"
+    },
+    {
+      "term": "margin",
+      "ipa": "/ˈmɑːr.dʒɪn/",
+      "meaning_zh": "利润率"
+    },
+    {
+      "term": "paradigm",
+      "ipa": "/ˈper.ə.daɪm/",
+      "meaning_zh": "产品或技术范式"
+    }
+  ]
+}
