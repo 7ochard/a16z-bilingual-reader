@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "article": {
-    "title": "Daisy Wolf",
-    "title_zh": "Daisy Wolf 出任 a16z 普通合伙人",
+    "title": "Uncovering Hidden Giants in the Industrial Stack",
+    "title_zh": "发现工业技术栈里的隐形巨头",
     "published_at": "2026-12-10",
-    "url": "https://a16z.com/daisy-wolf/"
+    "url": "https://a16z.com/uncovering-hidden-giants-in-the-industrial-stack/"
   },
   "words": [
     {
-      "term": "conviction",
-      "ipa": "/kənˈvɪk.ʃən/",
-      "meaning_zh": "坚定信念"
+      "term": "anomaly",
+      "ipa": "/əˈnɑː.mə.li/",
+      "meaning_zh": "异常现象"
     },
     {
-      "term": "hurdle",
-      "ipa": "/ˈhɝː.dəl/",
-      "meaning_zh": "推进障碍"
-    },
-    {
-      "term": "instinctive",
-      "ipa": "/ɪnˈstɪŋk.tɪv/",
-      "meaning_zh": "出于直觉的"
-    },
-    {
-      "term": "optimism",
-      "ipa": "/ˈɑːp.tə.mɪ.zəm/",
-      "meaning_zh": "乐观判断"
-    },
-    {
-      "term": "longevity",
-      "ipa": "/lɑːnˈdʒev.ə.t̬i/",
-      "meaning_zh": "长寿"
-    },
-    {
-      "term": "allocation",
-      "ipa": "/ˌæl.əˈkeɪ.ʃən/",
-      "meaning_zh": "获配投资份额"
-    },
-    {
-      "term": "discipline",
-      "ipa": "/ˈdɪs.ə.plɪn/",
-      "meaning_zh": "专业领域"
+      "term": "latent",
+      "ipa": "/ˈleɪ.tənt/",
+      "meaning_zh": "尚未释放的"
     },
     {
       "term": "siloed",
       "ipa": "/ˈsaɪ.loʊd/",
-      "meaning_zh": "相互隔绝的"
+      "meaning_zh": "彼此隔离的"
     },
     {
-      "term": "entrepreneur",
-      "ipa": "/ˌɑːn.trə.prəˈnɝː/",
-      "meaning_zh": "创业者"
+      "term": "commodity",
+      "ipa": "/kəˈmɑː.də.t̬i/",
+      "meaning_zh": "大宗商品"
     },
     {
-      "term": "incisive",
-      "ipa": "/ɪnˈsaɪ.sɪv/",
-      "meaning_zh": "切中要害的"
+      "term": "yield",
+      "ipa": "/jiːld/",
+      "meaning_zh": "良品率"
+    },
+    {
+      "term": "throughput",
+      "ipa": "/ˈθruː.pʊt/",
+      "meaning_zh": "单位时间产出"
+    },
+    {
+      "term": "equilibrium",
+      "ipa": "/ˌiː.kwəˈlɪb.ri.əm/",
+      "meaning_zh": "平衡状态"
+    },
+    {
+      "term": "fragmented",
+      "ipa": "/fræɡˈmen.t̬ɪd/",
+      "meaning_zh": "分散割裂的"
+    },
+    {
+      "term": "proprietary",
+      "ipa": "/prəˈpraɪə.ter.i/",
+      "meaning_zh": "厂商专有的"
+    },
+    {
+      "term": "churn",
+      "ipa": "/tʃɝːn/",
+      "meaning_zh": "客户流失率"
     }
   ]
 }

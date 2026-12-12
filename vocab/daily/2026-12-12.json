@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-12",
+  "article": {
+    "title": "Uncovering Hidden Giants in the Industrial Stack",
+    "title_zh": "发现工业技术栈里的隐形巨头",
+    "published_at": "2026-12-10",
+    "url": "https://a16z.com/uncovering-hidden-giants-in-the-industrial-stack/"
+  },
+  "words": [
+    {
+      "term": "anomaly",
+      "ipa": "/əˈnɑː.mə.li/",
+      "meaning_zh": "异常现象"
+    },
+    {
+      "term": "latent",
+      "ipa": "/ˈleɪ.tənt/",
+      "meaning_zh": "尚未释放的"
+    },
+    {
+      "term": "siloed",
+      "ipa": "/ˈsaɪ.loʊd/",
+      "meaning_zh": "彼此隔离的"
+    },
+    {
+      "term": "commodity",
+      "ipa": "/kəˈmɑː.də.t̬i/",
+      "meaning_zh": "大宗商品"
+    },
+    {
+      "term": "yield",
+      "ipa": "/jiːld/",
+      "meaning_zh": "良品率"
+    },
+    {
+      "term": "throughput",
+      "ipa": "/ˈθruː.pʊt/",
+      "meaning_zh": "单位时间产出"
+    },
+    {
+      "term": "equilibrium",
+      "ipa": "/ˌiː.kwəˈlɪb.ri.əm/",
+      "meaning_zh": "平衡状态"
+    },
+    {
+      "term": "fragmented",
+      "ipa": "/fræɡˈmen.t̬ɪd/",
+      "meaning_zh": "分散割裂的"
+    },
+    {
+      "term": "proprietary",
+      "ipa": "/prəˈpraɪə.ter.i/",
+      "meaning_zh": "厂商专有的"
+    },
+    {
+      "term": "churn",
+      "ipa": "/tʃɝːn/",
+      "meaning_zh": "客户流失率"
+    }
+  ]
+}
