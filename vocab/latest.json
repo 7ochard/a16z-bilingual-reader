@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "article": {
-    "title": "Uncovering Hidden Giants in the Industrial Stack",
-    "title_zh": "发现工业技术栈里的隐形巨头",
-    "published_at": "2026-12-10",
-    "url": "https://a16z.com/uncovering-hidden-giants-in-the-industrial-stack/"
+    "title": "Charts of the Week: Agents Pay In Cache",
+    "title_zh": "每周图表：AI 智能体靠缓存降成本",
+    "published_at": "2026-12-11",
+    "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache"
   },
   "words": [
     {
-      "term": "anomaly",
-      "ipa": "/əˈnɑː.mə.li/",
-      "meaning_zh": "异常现象"
+      "term": "cache",
+      "ipa": "/kæʃ/",
+      "meaning_zh": "缓存"
     },
     {
-      "term": "latent",
-      "ipa": "/ˈleɪ.tənt/",
-      "meaning_zh": "尚未释放的"
+      "term": "salient",
+      "ipa": "/ˈseɪ.li.ənt/",
+      "meaning_zh": "最值得注意的"
     },
     {
-      "term": "siloed",
-      "ipa": "/ˈsaɪ.loʊd/",
-      "meaning_zh": "彼此隔离的"
+      "term": "inflection",
+      "ipa": "/ɪnˈflek.ʃən/",
+      "meaning_zh": "趋势转折"
     },
     {
-      "term": "commodity",
-      "ipa": "/kəˈmɑː.də.t̬i/",
-      "meaning_zh": "大宗商品"
+      "term": "determinant",
+      "ipa": "/dɪˈtɝː.mɪ.nənt/",
+      "meaning_zh": "决定因素"
     },
     {
-      "term": "yield",
-      "ipa": "/jiːld/",
-      "meaning_zh": "良品率"
+      "term": "feasible",
+      "ipa": "/ˈfiː.zə.bəl/",
+      "meaning_zh": "经济上可行的"
     },
     {
-      "term": "throughput",
-      "ipa": "/ˈθruː.pʊt/",
-      "meaning_zh": "单位时间产出"
+      "term": "commensurate",
+      "ipa": "/kəˈmen.sjɚ.ət/",
+      "meaning_zh": "相称的"
     },
     {
-      "term": "equilibrium",
-      "ipa": "/ˌiː.kwəˈlɪb.ri.əm/",
-      "meaning_zh": "平衡状态"
+      "term": "attributable",
+      "ipa": "/əˈtrɪb.jə.t̬ə.bəl/",
+      "meaning_zh": "可归因于的"
     },
     {
-      "term": "fragmented",
-      "ipa": "/fræɡˈmen.t̬ɪd/",
-      "meaning_zh": "分散割裂的"
+      "term": "adoption",
+      "ipa": "/əˈdɑːp.ʃən/",
+      "meaning_zh": "采用"
     },
     {
-      "term": "proprietary",
-      "ipa": "/prəˈpraɪə.ter.i/",
-      "meaning_zh": "厂商专有的"
+      "term": "cohort",
+      "ipa": "/ˈkoʊ.hɔːrt/",
+      "meaning_zh": "同批观察组"
     },
     {
-      "term": "churn",
-      "ipa": "/tʃɝːn/",
-      "meaning_zh": "客户流失率"
+      "term": "malaise",
+      "ipa": "/məlˈeɪz/",
+      "meaning_zh": "持续低迷"
     }
   ]
 }
