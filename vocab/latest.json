@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "article": {
-    "title": "Charts of the Week: Agents Pay In Cache",
-    "title_zh": "每周图表：AI 智能体靠缓存降成本",
-    "published_at": "2026-12-11",
-    "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache"
+    "title": "Investing in World Mechanics",
+    "title_zh": "投资 World Mechanics",
+    "published_at": "2026-12-09",
+    "url": "https://a16z.com/announcement/investing-in-world-mechanics/"
   },
   "words": [
     {
-      "term": "cache",
-      "ipa": "/kæʃ/",
-      "meaning_zh": "缓存"
+      "term": "reliably",
+      "ipa": "/rɪˈlaɪ.ə.bli/",
+      "meaning_zh": "可靠地"
     },
     {
-      "term": "salient",
-      "ipa": "/ˈseɪ.li.ənt/",
-      "meaning_zh": "最值得注意的"
+      "term": "deployment",
+      "ipa": "/dɪˈplɔɪ.mənt/",
+      "meaning_zh": "投入实际使用"
     },
     {
-      "term": "inflection",
-      "ipa": "/ɪnˈflek.ʃən/",
-      "meaning_zh": "趋势转折"
+      "term": "underlying",
+      "ipa": "/ˌʌn.dɚˈlaɪ.ɪŋ/",
+      "meaning_zh": "底层的"
     },
     {
-      "term": "determinant",
-      "ipa": "/dɪˈtɝː.mɪ.nənt/",
-      "meaning_zh": "决定因素"
+      "term": "distinction",
+      "ipa": "/dɪˈstɪŋk.ʃən/",
+      "meaning_zh": "关键区别"
     },
     {
-      "term": "feasible",
-      "ipa": "/ˈfiː.zə.bəl/",
-      "meaning_zh": "经济上可行的"
+      "term": "anticipate",
+      "ipa": "/ænˈtɪs.ə.peɪt/",
+      "meaning_zh": "提前预判"
     },
     {
-      "term": "commensurate",
-      "ipa": "/kəˈmen.sjɚ.ət/",
-      "meaning_zh": "相称的"
+      "term": "expertise",
+      "ipa": "/ˌek.spɝːˈtiːz/",
+      "meaning_zh": "专业能力"
     },
     {
-      "term": "attributable",
-      "ipa": "/əˈtrɪb.jə.t̬ə.bəl/",
-      "meaning_zh": "可归因于的"
+      "term": "specialize",
+      "ipa": "/ˈspeʃ.ə.laɪz/",
+      "meaning_zh": "专攻"
     },
     {
-      "term": "adoption",
-      "ipa": "/əˈdɑːp.ʃən/",
-      "meaning_zh": "采用"
+      "term": "mechanistic",
+      "ipa": "/ˌmek.əˈnɪs.tɪk/",
+      "meaning_zh": "关注内部机制的"
     },
     {
-      "term": "cohort",
-      "ipa": "/ˈkoʊ.hɔːrt/",
-      "meaning_zh": "同批观察组"
+      "term": "intersection",
+      "ipa": "/ˌɪn.t̬ɚˈsek.ʃən/",
+      "meaning_zh": "交叉地带"
     },
     {
-      "term": "malaise",
-      "ipa": "/məlˈeɪz/",
-      "meaning_zh": "持续低迷"
+      "term": "strategy",
+      "ipa": "/ˈstræt̬.ə.dʒi/",
+      "meaning_zh": "策略"
     }
   ]
 }
