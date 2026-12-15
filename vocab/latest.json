@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "article": {
-    "title": "Investing in World Mechanics",
-    "title_zh": "投资 World Mechanics",
+    "title": "Investing in Valkai",
+    "title_zh": "投资 Valkai",
     "published_at": "2026-12-09",
-    "url": "https://a16z.com/announcement/investing-in-world-mechanics/"
+    "url": "https://a16z.com/announcement/investing-in-valkai/"
   },
   "words": [
     {
-      "term": "reliably",
-      "ipa": "/rɪˈlaɪ.ə.bli/",
-      "meaning_zh": "可靠地"
+      "term": "regulatory",
+      "ipa": "/ˈreɡ.jə.lə.tɔːr.i/",
+      "meaning_zh": "监管相关的"
     },
     {
-      "term": "deployment",
-      "ipa": "/dɪˈplɔɪ.mənt/",
-      "meaning_zh": "投入实际使用"
+      "term": "abundance",
+      "ipa": "/əˈbʌn.dəns/",
+      "meaning_zh": "供给充足"
     },
     {
-      "term": "underlying",
-      "ipa": "/ˌʌn.dɚˈlaɪ.ɪŋ/",
-      "meaning_zh": "底层的"
+      "term": "bottleneck",
+      "ipa": "/ˈbɑː.t̬əl.nek/",
+      "meaning_zh": "流程瓶颈"
     },
     {
-      "term": "distinction",
-      "ipa": "/dɪˈstɪŋk.ʃən/",
-      "meaning_zh": "关键区别"
+      "term": "downstream",
+      "ipa": "/ˌdaʊnˈstriːm/",
+      "meaning_zh": "在流程下游"
     },
     {
-      "term": "anticipate",
-      "ipa": "/ænˈtɪs.ə.peɪt/",
-      "meaning_zh": "提前预判"
+      "term": "commercial",
+      "ipa": "/kəˈmɝː.ʃəl/",
+      "meaning_zh": "商业运营的"
     },
     {
-      "term": "expertise",
-      "ipa": "/ˌek.spɝːˈtiːz/",
-      "meaning_zh": "专业能力"
+      "term": "exacting",
+      "ipa": "/ɪɡˈzæk.tɪŋ/",
+      "meaning_zh": "要求严苛的"
     },
     {
-      "term": "specialize",
-      "ipa": "/ˈspeʃ.ə.laɪz/",
-      "meaning_zh": "专攻"
+      "term": "coordinate",
+      "ipa": "/koʊˈɔːr.dən.eɪt/",
+      "meaning_zh": "协调协作"
     },
     {
-      "term": "mechanistic",
-      "ipa": "/ˌmek.əˈnɪs.tɪk/",
-      "meaning_zh": "关注内部机制的"
+      "term": "transformation",
+      "ipa": "/ˌtræns.fɚˈmeɪ.ʃən/",
+      "meaning_zh": "数据转换"
     },
     {
-      "term": "intersection",
-      "ipa": "/ˌɪn.t̬ɚˈsek.ʃən/",
-      "meaning_zh": "交叉地带"
+      "term": "patent",
+      "ipa": "/ˈpæt.ənt/",
+      "meaning_zh": "专利"
     },
     {
-      "term": "strategy",
-      "ipa": "/ˈstræt̬.ə.dʒi/",
-      "meaning_zh": "策略"
+      "term": "incremental",
+      "ipa": "/ˌɪŋ.krəˈmen.t̬əl/",
+      "meaning_zh": "额外增加的"
     }
   ]
 }

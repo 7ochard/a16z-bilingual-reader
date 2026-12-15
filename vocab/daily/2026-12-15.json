@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-15",
+  "article": {
+    "title": "Investing in Valkai",
+    "title_zh": "投资 Valkai",
+    "published_at": "2026-12-09",
+    "url": "https://a16z.com/announcement/investing-in-valkai/"
+  },
+  "words": [
+    {
+      "term": "regulatory",
+      "ipa": "/ˈreɡ.jə.lə.tɔːr.i/",
+      "meaning_zh": "监管相关的"
+    },
+    {
+      "term": "abundance",
+      "ipa": "/əˈbʌn.dəns/",
+      "meaning_zh": "供给充足"
+    },
+    {
+      "term": "bottleneck",
+      "ipa": "/ˈbɑː.t̬əl.nek/",
+      "meaning_zh": "流程瓶颈"
+    },
+    {
+      "term": "downstream",
+      "ipa": "/ˌdaʊnˈstriːm/",
+      "meaning_zh": "在流程下游"
+    },
+    {
+      "term": "commercial",
+      "ipa": "/kəˈmɝː.ʃəl/",
+      "meaning_zh": "商业运营的"
+    },
+    {
+      "term": "exacting",
+      "ipa": "/ɪɡˈzæk.tɪŋ/",
+      "meaning_zh": "要求严苛的"
+    },
+    {
+      "term": "coordinate",
+      "ipa": "/koʊˈɔːr.dən.eɪt/",
+      "meaning_zh": "协调协作"
+    },
+    {
+      "term": "transformation",
+      "ipa": "/ˌtræns.fɚˈmeɪ.ʃən/",
+      "meaning_zh": "数据转换"
+    },
+    {
+      "term": "patent",
+      "ipa": "/ˈpæt.ənt/",
+      "meaning_zh": "专利"
+    },
+    {
+      "term": "incremental",
+      "ipa": "/ˌɪŋ.krəˈmen.t̬əl/",
+      "meaning_zh": "额外增加的"
+    }
+  ]
+}
