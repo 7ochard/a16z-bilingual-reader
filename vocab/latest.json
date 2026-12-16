@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "article": {
-    "title": "Investing in Valkai",
-    "title_zh": "投资 Valkai",
-    "published_at": "2026-12-09",
-    "url": "https://a16z.com/announcement/investing-in-valkai/"
+    "title": "Investing in Manifest",
+    "title_zh": "投资 Manifest",
+    "published_at": "2026-12-15",
+    "url": "https://a16z.com/announcement/investing-in-manifest/"
   },
   "words": [
     {
-      "term": "regulatory",
-      "ipa": "/ˈreɡ.jə.lə.tɔːr.i/",
-      "meaning_zh": "监管相关的"
+      "term": "assessment",
+      "ipa": "/əˈses.mənt/",
+      "meaning_zh": "结果评估"
     },
     {
-      "term": "abundance",
-      "ipa": "/əˈbʌn.dəns/",
-      "meaning_zh": "供给充足"
+      "term": "reward",
+      "ipa": "/rɪˈwɔːrd/",
+      "meaning_zh": "奖励信号"
     },
     {
-      "term": "bottleneck",
-      "ipa": "/ˈbɑː.t̬əl.nek/",
-      "meaning_zh": "流程瓶颈"
+      "term": "iterate",
+      "ipa": "/ˈɪt̬.ə.reɪt/",
+      "meaning_zh": "反复改进"
     },
     {
-      "term": "downstream",
-      "ipa": "/ˌdaʊnˈstriːm/",
-      "meaning_zh": "在流程下游"
+      "term": "harness",
+      "ipa": "/ˈhɑːr.nəs/",
+      "meaning_zh": "智能体运行框架"
     },
     {
-      "term": "commercial",
-      "ipa": "/kəˈmɝː.ʃəl/",
-      "meaning_zh": "商业运营的"
+      "term": "vendor",
+      "ipa": "/ˈven.dɚ/",
+      "meaning_zh": "供应商"
     },
     {
-      "term": "exacting",
-      "ipa": "/ɪɡˈzæk.tɪŋ/",
-      "meaning_zh": "要求严苛的"
+      "term": "infrastructure",
+      "ipa": "/ˈɪn.frəˌstrʌk.tʃɚ/",
+      "meaning_zh": "运行基础设施"
     },
     {
-      "term": "coordinate",
-      "ipa": "/koʊˈɔːr.dən.eɪt/",
-      "meaning_zh": "协调协作"
+      "term": "benchmark",
+      "ipa": "/ˈbentʃ.mɑːrk/",
+      "meaning_zh": "基准测试"
     },
     {
-      "term": "transformation",
-      "ipa": "/ˌtræns.fɚˈmeɪ.ʃən/",
-      "meaning_zh": "数据转换"
+      "term": "framework",
+      "ipa": "/ˈfreɪm.wɝːk/",
+      "meaning_zh": "通用框架"
     },
     {
-      "term": "patent",
-      "ipa": "/ˈpæt.ənt/",
-      "meaning_zh": "专利"
+      "term": "collaborate",
+      "ipa": "/kəˈlæb.ə.reɪt/",
+      "meaning_zh": "协作"
     },
     {
-      "term": "incremental",
-      "ipa": "/ˌɪŋ.krəˈmen.t̬əl/",
-      "meaning_zh": "额外增加的"
+      "term": "rollout",
+      "ipa": "/ˈroʊlˌaʊt/",
+      "meaning_zh": "智能体执行轨迹"
     }
   ]
 }

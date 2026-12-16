@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "article": {
+    "title": "Investing in Manifest",
+    "title_zh": "投资 Manifest",
+    "published_at": "2026-12-15",
+    "url": "https://a16z.com/announcement/investing-in-manifest/"
+  },
+  "words": [
+    {
+      "term": "assessment",
+      "ipa": "/əˈses.mənt/",
+      "meaning_zh": "结果评估"
+    },
+    {
+      "term": "reward",
+      "ipa": "/rɪˈwɔːrd/",
+      "meaning_zh": "奖励信号"
+    },
+    {
+      "term": "iterate",
+      "ipa": "/ˈɪt̬.ə.reɪt/",
+      "meaning_zh": "反复改进"
+    },
+    {
+      "term": "harness",
+      "ipa": "/ˈhɑːr.nəs/",
+      "meaning_zh": "智能体运行框架"
+    },
+    {
+      "term": "vendor",
+      "ipa": "/ˈven.dɚ/",
+      "meaning_zh": "供应商"
+    },
+    {
+      "term": "infrastructure",
+      "ipa": "/ˈɪn.frəˌstrʌk.tʃɚ/",
+      "meaning_zh": "运行基础设施"
+    },
+    {
+      "term": "benchmark",
+      "ipa": "/ˈbentʃ.mɑːrk/",
+      "meaning_zh": "基准测试"
+    },
+    {
+      "term": "framework",
+      "ipa": "/ˈfreɪm.wɝːk/",
+      "meaning_zh": "通用框架"
+    },
+    {
+      "term": "collaborate",
+      "ipa": "/kəˈlæb.ə.reɪt/",
+      "meaning_zh": "协作"
+    },
+    {
+      "term": "rollout",
+      "ipa": "/ˈroʊlˌaʊt/",
+      "meaning_zh": "智能体执行轨迹"
+    }
+  ]
+}
