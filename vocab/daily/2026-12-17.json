@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-17",
+  "article": {
+    "title": "Big Ideas 2027: Part 2",
+    "title_zh": "2027 大创想 第二辑",
+    "published_at": "2026-12-16",
+    "url": "https://www.a16z.news/p/big-ideas-2027-part-2"
+  },
+  "words": [
+    {
+      "term": "immersive",
+      "ipa": "/ɪˈmɝː.sɪv/",
+      "meaning_zh": "沉浸式的"
+    },
+    {
+      "term": "breakout",
+      "ipa": "/ˈbreɪk.aʊt/",
+      "meaning_zh": "迅速走红的"
+    },
+    {
+      "term": "visualize",
+      "ipa": "/ˈvɪʒ.u.əˌlɑɪz/",
+      "meaning_zh": "可视化呈现"
+    },
+    {
+      "term": "customize",
+      "ipa": "/ˈkʌs.tə.maɪz/",
+      "meaning_zh": "按需定制"
+    },
+    {
+      "term": "pattern",
+      "ipa": "/ˈpæt̬.ɚn/",
+      "meaning_zh": "裁剪纸样"
+    },
+    {
+      "term": "wardrobe",
+      "ipa": "/ˈwɔːr.droʊb/",
+      "meaning_zh": "个人衣物集合"
+    },
+    {
+      "term": "modality",
+      "ipa": "/moʊˈdæl.ə.t̬i/",
+      "meaning_zh": "数据采集模态"
+    },
+    {
+      "term": "infer",
+      "ipa": "/ɪnˈfɝː/",
+      "meaning_zh": "从信号推断"
+    },
+    {
+      "term": "incentive",
+      "ipa": "/ɪnˈsen.t̬ɪv/",
+      "meaning_zh": "商业驱动力"
+    },
+    {
+      "term": "bespoke",
+      "ipa": "/bɪˈspoʊk/",
+      "meaning_zh": "按个体需求定制的"
+    }
+  ]
+}
