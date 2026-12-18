@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "article": {
-    "title": "Big Ideas 2027: Part 2",
-    "title_zh": "2027 大创想 第二辑",
-    "published_at": "2026-12-16",
-    "url": "https://www.a16z.news/p/big-ideas-2027-part-2"
+    "title": "Stripe & the APIs of the Future",
+    "title_zh": "Stripe 与未来的 API",
+    "published_at": "2026-12-17",
+    "url": "https://a16z.com/stripe-the-apis-of-the-future/"
   },
   "words": [
     {
-      "term": "immersive",
-      "ipa": "/ɪˈmɝː.sɪv/",
-      "meaning_zh": "沉浸式的"
+      "term": "revenue",
+      "ipa": "/ˈrev.ə.nuː/",
+      "meaning_zh": "营收"
     },
     {
-      "term": "breakout",
-      "ipa": "/ˈbreɪk.aʊt/",
-      "meaning_zh": "迅速走红的"
+      "term": "battleground",
+      "ipa": "/ˈbætlˌɡraʊnd/",
+      "meaning_zh": "竞争焦点"
     },
     {
-      "term": "visualize",
-      "ipa": "/ˈvɪʒ.u.əˌlɑɪz/",
-      "meaning_zh": "可视化呈现"
+      "term": "acquisition",
+      "ipa": "/ˌæk.wəˈzɪʃ.ən/",
+      "meaning_zh": "企业收购"
     },
     {
-      "term": "customize",
-      "ipa": "/ˈkʌs.tə.maɪz/",
-      "meaning_zh": "按需定制"
+      "term": "infrastructure",
+      "ipa": "/ˈɪn.frəˌstrʌk.tʃɚ/",
+      "meaning_zh": "基础设施"
     },
     {
-      "term": "pattern",
-      "ipa": "/ˈpæt̬.ɚn/",
-      "meaning_zh": "裁剪纸样"
+      "term": "programmable",
+      "ipa": "/prəˈɡræməbl̩/",
+      "meaning_zh": "可编程的"
     },
     {
-      "term": "wardrobe",
-      "ipa": "/ˈwɔːr.droʊb/",
-      "meaning_zh": "个人衣物集合"
+      "term": "upmarket",
+      "ipa": "/ˈʌp.mɑːr.kɪt/",
+      "meaning_zh": "向大型客户市场"
     },
     {
-      "term": "modality",
-      "ipa": "/moʊˈdæl.ə.t̬i/",
-      "meaning_zh": "数据采集模态"
+      "term": "payout",
+      "ipa": "/ˈpeɪ.aʊt/",
+      "meaning_zh": "向收款方打款"
     },
     {
-      "term": "infer",
-      "ipa": "/ɪnˈfɝː/",
-      "meaning_zh": "从信号推断"
+      "term": "compliance",
+      "ipa": "/kəmˈplaɪ.əns/",
+      "meaning_zh": "合规"
     },
     {
-      "term": "incentive",
-      "ipa": "/ɪnˈsen.t̬ɪv/",
-      "meaning_zh": "商业驱动力"
+      "term": "incorporation",
+      "ipa": "/ɪnˌkɔr.pəˈreɪ.ʃən/",
+      "meaning_zh": "公司注册成立"
     },
     {
-      "term": "bespoke",
-      "ipa": "/bɪˈspoʊk/",
-      "meaning_zh": "按个体需求定制的"
+      "term": "deterministic",
+      "ipa": "/dɪ.tɝː.məˈnɪs.tɪk/",
+      "meaning_zh": "结果确定的"
     }
   ]
 }

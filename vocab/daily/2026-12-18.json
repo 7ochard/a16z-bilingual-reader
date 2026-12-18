@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-18",
+  "article": {
+    "title": "Stripe & the APIs of the Future",
+    "title_zh": "Stripe 与未来的 API",
+    "published_at": "2026-12-17",
+    "url": "https://a16z.com/stripe-the-apis-of-the-future/"
+  },
+  "words": [
+    {
+      "term": "revenue",
+      "ipa": "/ˈrev.ə.nuː/",
+      "meaning_zh": "营收"
+    },
+    {
+      "term": "battleground",
+      "ipa": "/ˈbætlˌɡraʊnd/",
+      "meaning_zh": "竞争焦点"
+    },
+    {
+      "term": "acquisition",
+      "ipa": "/ˌæk.wəˈzɪʃ.ən/",
+      "meaning_zh": "企业收购"
+    },
+    {
+      "term": "infrastructure",
+      "ipa": "/ˈɪn.frəˌstrʌk.tʃɚ/",
+      "meaning_zh": "基础设施"
+    },
+    {
+      "term": "programmable",
+      "ipa": "/prəˈɡræməbl̩/",
+      "meaning_zh": "可编程的"
+    },
+    {
+      "term": "upmarket",
+      "ipa": "/ˈʌp.mɑːr.kɪt/",
+      "meaning_zh": "向大型客户市场"
+    },
+    {
+      "term": "payout",
+      "ipa": "/ˈpeɪ.aʊt/",
+      "meaning_zh": "向收款方打款"
+    },
+    {
+      "term": "compliance",
+      "ipa": "/kəmˈplaɪ.əns/",
+      "meaning_zh": "合规"
+    },
+    {
+      "term": "incorporation",
+      "ipa": "/ɪnˌkɔr.pəˈreɪ.ʃən/",
+      "meaning_zh": "公司注册成立"
+    },
+    {
+      "term": "deterministic",
+      "ipa": "/dɪ.tɝː.məˈnɪs.tɪk/",
+      "meaning_zh": "结果确定的"
+    }
+  ]
+}
