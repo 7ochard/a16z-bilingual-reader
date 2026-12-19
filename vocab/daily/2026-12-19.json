@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-19",
+  "article": {
+    "title": "Big Ideas 2027: Part 1",
+    "title_zh": "2027 大创想 第一辑",
+    "published_at": "2026-12-16",
+    "url": "https://www.a16z.news/p/big-ideas-2027-part-1"
+  },
+  "words": [
+    {
+      "term": "onboarding",
+      "ipa": "/ɑːnˈbɔːr.dɪŋ/",
+      "meaning_zh": "客户上手流程"
+    },
+    {
+      "term": "churn",
+      "ipa": "/tʃɝːn/",
+      "meaning_zh": "客户流失"
+    },
+    {
+      "term": "simulation",
+      "ipa": "/ˌsɪm.jəˈleɪ.ʃən/",
+      "meaning_zh": "模拟试验"
+    },
+    {
+      "term": "qualified",
+      "ipa": "/ˈkwɑː.lə.faɪd/",
+      "meaning_zh": "符合筛选标准的"
+    },
+    {
+      "term": "calibrate",
+      "ipa": "/ˈkæl.ə.breɪt/",
+      "meaning_zh": "用实测结果校准"
+    },
+    {
+      "term": "audit",
+      "ipa": "/ˈɑː.dɪt/",
+      "meaning_zh": "审计核查"
+    },
+    {
+      "term": "rollout",
+      "ipa": "/ˈroʊlˌaʊt/",
+      "meaning_zh": "上线投放"
+    },
+    {
+      "term": "rubric",
+      "ipa": "/ˈruː.brɪk/",
+      "meaning_zh": "评分细则"
+    },
+    {
+      "term": "moat",
+      "ipa": "/moʊt/",
+      "meaning_zh": "难以复制的优势"
+    },
+    {
+      "term": "proprietary",
+      "ipa": "/prəˈpraɪə.ter.i/",
+      "meaning_zh": "企业独有的"
+    }
+  ]
+}

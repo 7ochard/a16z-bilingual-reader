@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "article": {
-    "title": "Stripe & the APIs of the Future",
-    "title_zh": "Stripe 与未来的 API",
-    "published_at": "2026-12-17",
-    "url": "https://a16z.com/stripe-the-apis-of-the-future/"
+    "title": "Big Ideas 2027: Part 1",
+    "title_zh": "2027 大创想 第一辑",
+    "published_at": "2026-12-16",
+    "url": "https://www.a16z.news/p/big-ideas-2027-part-1"
   },
   "words": [
     {
-      "term": "revenue",
-      "ipa": "/ˈrev.ə.nuː/",
-      "meaning_zh": "营收"
+      "term": "onboarding",
+      "ipa": "/ɑːnˈbɔːr.dɪŋ/",
+      "meaning_zh": "客户上手流程"
     },
     {
-      "term": "battleground",
-      "ipa": "/ˈbætlˌɡraʊnd/",
-      "meaning_zh": "竞争焦点"
+      "term": "churn",
+      "ipa": "/tʃɝːn/",
+      "meaning_zh": "客户流失"
     },
     {
-      "term": "acquisition",
-      "ipa": "/ˌæk.wəˈzɪʃ.ən/",
-      "meaning_zh": "企业收购"
+      "term": "simulation",
+      "ipa": "/ˌsɪm.jəˈleɪ.ʃən/",
+      "meaning_zh": "模拟试验"
     },
     {
-      "term": "infrastructure",
-      "ipa": "/ˈɪn.frəˌstrʌk.tʃɚ/",
-      "meaning_zh": "基础设施"
+      "term": "qualified",
+      "ipa": "/ˈkwɑː.lə.faɪd/",
+      "meaning_zh": "符合筛选标准的"
     },
     {
-      "term": "programmable",
-      "ipa": "/prəˈɡræməbl̩/",
-      "meaning_zh": "可编程的"
+      "term": "calibrate",
+      "ipa": "/ˈkæl.ə.breɪt/",
+      "meaning_zh": "用实测结果校准"
     },
     {
-      "term": "upmarket",
-      "ipa": "/ˈʌp.mɑːr.kɪt/",
-      "meaning_zh": "向大型客户市场"
+      "term": "audit",
+      "ipa": "/ˈɑː.dɪt/",
+      "meaning_zh": "审计核查"
     },
     {
-      "term": "payout",
-      "ipa": "/ˈpeɪ.aʊt/",
-      "meaning_zh": "向收款方打款"
+      "term": "rollout",
+      "ipa": "/ˈroʊlˌaʊt/",
+      "meaning_zh": "上线投放"
     },
     {
-      "term": "compliance",
-      "ipa": "/kəmˈplaɪ.əns/",
-      "meaning_zh": "合规"
+      "term": "rubric",
+      "ipa": "/ˈruː.brɪk/",
+      "meaning_zh": "评分细则"
     },
     {
-      "term": "incorporation",
-      "ipa": "/ɪnˌkɔr.pəˈreɪ.ʃən/",
-      "meaning_zh": "公司注册成立"
+      "term": "moat",
+      "ipa": "/moʊt/",
+      "meaning_zh": "难以复制的优势"
     },
     {
-      "term": "deterministic",
-      "ipa": "/dɪ.tɝː.məˈnɪs.tɪk/",
-      "meaning_zh": "结果确定的"
+      "term": "proprietary",
+      "ipa": "/prəˈpraɪə.ter.i/",
+      "meaning_zh": "企业独有的"
     }
   ]
 }
