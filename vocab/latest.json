@@ -1,61 +1,16 @@
 {
-  "date": "2026-12-19",
-  "article": {
-    "title": "Big Ideas 2027: Part 1",
-    "title_zh": "2027 大创想 第一辑",
-    "published_at": "2026-12-16",
-    "url": "https://www.a16z.news/p/big-ideas-2027-part-1"
-  },
-  "words": [
-    {
-      "term": "onboarding",
-      "ipa": "/ɑːnˈbɔːr.dɪŋ/",
-      "meaning_zh": "客户上手流程"
-    },
-    {
-      "term": "churn",
-      "ipa": "/tʃɝːn/",
-      "meaning_zh": "客户流失"
-    },
-    {
-      "term": "simulation",
-      "ipa": "/ˌsɪm.jəˈleɪ.ʃən/",
-      "meaning_zh": "模拟试验"
-    },
-    {
-      "term": "qualified",
-      "ipa": "/ˈkwɑː.lə.faɪd/",
-      "meaning_zh": "符合筛选标准的"
-    },
-    {
-      "term": "calibrate",
-      "ipa": "/ˈkæl.ə.breɪt/",
-      "meaning_zh": "用实测结果校准"
-    },
-    {
-      "term": "audit",
-      "ipa": "/ˈɑː.dɪt/",
-      "meaning_zh": "审计核查"
-    },
-    {
-      "term": "rollout",
-      "ipa": "/ˈroʊlˌaʊt/",
-      "meaning_zh": "上线投放"
-    },
-    {
-      "term": "rubric",
-      "ipa": "/ˈruː.brɪk/",
-      "meaning_zh": "评分细则"
-    },
-    {
-      "term": "moat",
-      "ipa": "/moʊt/",
-      "meaning_zh": "难以复制的优势"
-    },
-    {
-      "term": "proprietary",
-      "ipa": "/prəˈpraɪə.ter.i/",
-      "meaning_zh": "企业独有的"
-    }
+  "date":"2026-12-20",
+  "article":{"title":"Charts of the Break: Fresh Data On Paid Consumer AI","title_zh":"付费消费者 AI 的新数据","published_at":"2026-12-18","url":"https://www.a16z.news/p/charts-of-the-break-peering-into"},
+  "words":[
+    {"term":"adoption","ipa":"/əˈdɑːp.ʃən/","meaning_zh":"采用；使用普及"},
+    {"term":"penetration","ipa":"/ˌpen.əˈtreɪ.ʃən/","meaning_zh":"市场渗透率"},
+    {"term":"payer","ipa":"/ˈpeɪ.ɚ/","meaning_zh":"付费用户"},
+    {"term":"incremental","ipa":"/ˌɪn.krəˈmen.t̬əl/","meaning_zh":"新增的；增量的"},
+    {"term":"subscription","ipa":"/səbˈskrɪp.ʃən/","meaning_zh":"订阅服务"},
+    {"term":"retention","ipa":"/rɪˈten.ʃən/","meaning_zh":"用户留存"},
+    {"term":"accelerate","ipa":"/əkˈsel.ə.reɪt/","meaning_zh":"加速；加快"},
+    {"term":"forecast","ipa":"/ˈfɔːr.kæst/","meaning_zh":"预测；预报"},
+    {"term":"collectible","ipa":"/kəˈlek.tə.bəl/","meaning_zh":"收藏品"},
+    {"term":"snapshot","ipa":"/ˈsnæp.ʃɑːt/","meaning_zh":"阶段性切片"}
   ]
 }
